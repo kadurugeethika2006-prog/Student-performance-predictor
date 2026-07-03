@@ -1,0 +1,6 @@
+{
+  "name": "Student Performance Predictor",
+  "description": "A modern full-stack web application powered by Random Forest ML regression and Gemini AI to predict academic grades and provide personalized student recovery suggestions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
